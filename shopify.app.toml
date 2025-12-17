@@ -1,0 +1,23 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "1ad6229eafa776da23b67e9144b91bb9"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+name = "checkout-ui-amanv"
+handle = "checkout-ui-amanv"
+
+[webhooks]
+api_version = "2025-01"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = ""
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
+
+[pos]
+embedded = false
+
+[build]
+dev_store_url = "team-omega-checkout-extension.myshopify.com"
